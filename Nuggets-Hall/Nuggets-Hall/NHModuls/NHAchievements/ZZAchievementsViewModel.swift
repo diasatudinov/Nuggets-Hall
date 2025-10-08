@@ -1,13 +1,21 @@
+//
+//  ZZAchievementsViewModel.swift
+//  Nuggets-Hall
+//
+//  Created by Dias Atudinov on 08.10.2025.
+//
+
+
 import SwiftUI
 
 class ZZAchievementsViewModel: ObservableObject {
     
     @Published var achievements: [NEGAchievement] = [
-        NEGAchievement(image: "achieve1ImageWS", title: "achieve1TextWS", isAchieved: false),
-        NEGAchievement(image: "achieve2ImageWS", title: "achieve2TextWS", isAchieved: false),
-        NEGAchievement(image: "achieve3ImageWS", title: "achieve3TextWS", isAchieved: false),
-        NEGAchievement(image: "achieve4ImageWS", title: "achieve4TextWS", isAchieved: false),
-        NEGAchievement(image: "achieve5ImageWS", title: "achieve5TextWS", isAchieved: false),
+        NEGAchievement(image: "achieve1ImageNH", title: "achieve1TextNH", isAchieved: false),
+        NEGAchievement(image: "achieve2ImageNH", title: "achieve2TextNH", isAchieved: false),
+        NEGAchievement(image: "achieve3ImageNH", title: "achieve3TextNH", isAchieved: false),
+        NEGAchievement(image: "achieve4ImageNH", title: "achieve4TextNH", isAchieved: false),
+        NEGAchievement(image: "achieve5ImageNH", title: "achieve5TextNH", isAchieved: false),
     ] {
         didSet {
             saveAchievementsItem()
@@ -18,7 +26,7 @@ class ZZAchievementsViewModel: ObservableObject {
         loadAchievementsItem()
     }
     
-    private let userDefaultsAchievementsKey = "achievementsKeyWS"
+    private let userDefaultsAchievementsKey = "achievementsKeyNH"
     
     func achieveToggle(_ achive: NEGAchievement) {
         guard let index = achievements.firstIndex(where: { $0.id == achive.id })

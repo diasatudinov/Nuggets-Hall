@@ -1,21 +1,28 @@
+//
+//  CPShopViewModel.swift
+//  Nuggets-Hall
+//
+//
+
+
 import SwiftUI
 
 
 final class CPShopViewModel: ObservableObject {
     // MARK: – Shop catalogues
     @Published var shopBgItems: [JGItem] = [
-        JGItem(name: "bg1", image: "bgImage1WS", icon: "gameBgIcon1WS", text: "gameBgText1WS", price: 100),
-        JGItem(name: "bg2", image: "bgImage2WS", icon: "gameBgIcon2WS", text: "gameBgText2WS", price: 100),
-        JGItem(name: "bg3", image: "bgImage3WS", icon: "gameBgIcon3WS", text: "gameBgText3WS", price: 100),
-        JGItem(name: "bg4", image: "bgImage4WS", icon: "gameBgIcon4WS", text: "gameBgText4WS", price: 100),
+        JGItem(name: "bg1", image: "bgImage1NH", icon: "gameBgIcon1NH", text: "gameBgText1NH", price: 100),
+        JGItem(name: "bg2", image: "bgImage2NH", icon: "gameBgIcon2NH", text: "gameBgText2NH", price: 100),
+        JGItem(name: "bg3", image: "bgImage3NH", icon: "gameBgIcon3NH", text: "gameBgText3NH", price: 100),
+        JGItem(name: "bg4", image: "bgImage4NH", icon: "gameBgIcon4NH", text: "gameBgText4NH", price: 100),
         
     ]
     
     @Published var shopSkinItems: [JGItem] = [
-        JGItem(name: "skin1", image: "skinImage1WS", icon: "skinIcon1WS", text: "skinText1WS", price: 100),
-        JGItem(name: "skin2", image: "skinImage2WS", icon: "skinIcon2WS", text: "skinText2WS", price: 100),
-        JGItem(name: "skin3", image: "skinImage3WS", icon: "skinIcon3WS", text: "skinText3WS", price: 100),
-        JGItem(name: "skin4", image: "skinImage4WS", icon: "skinIcon4WS", text: "skinText4WS", price: 100),
+        JGItem(name: "skin1", image: "skinImage1NH", icon: "skinIcon1NH", text: "skinText1NH", price: 100),
+        JGItem(name: "skin2", image: "skinImage2NH", icon: "skinIcon2NH", text: "skinText2NH", price: 100),
+        JGItem(name: "skin3", image: "skinImage3NH", icon: "skinIcon3NH", text: "skinText3NH", price: 100),
+        JGItem(name: "skin4", image: "skinImage4NH", icon: "skinIcon4NH", text: "skinText4NH", price: 100),
         
     ]
     

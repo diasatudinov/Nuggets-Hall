@@ -1,11 +1,19 @@
+//
+//  ZZCoinBg.swift
+//  Nuggets-Hall
+//
+//  Created by Dias Atudinov on 07.10.2025.
+//
+
+
 import SwiftUI
 
 struct ZZCoinBg: View {
     @StateObject var user = ZZUser.shared
-    var height: CGFloat = ZZDeviceManager.shared.deviceType == .pad ? 100:65
+    var height: CGFloat = ZZDeviceManager.shared.deviceType == .pad ? 100:60
     var body: some View {
         ZStack {
-            Image(.coinsBgY)
+            Image(.coinsBgNH)
                 .resizable()
                 .scaledToFit()
             

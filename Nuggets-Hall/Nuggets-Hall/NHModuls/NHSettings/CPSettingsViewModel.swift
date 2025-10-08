@@ -1,3 +1,10 @@
+//
+//  CPSettingsViewModel.swift
+//  Nuggets-Hall
+//
+//
+
+
 import SwiftUI
 
 class CPSettingsViewModel: ObservableObject {
