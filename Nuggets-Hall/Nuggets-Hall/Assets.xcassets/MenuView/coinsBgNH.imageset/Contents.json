@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "coinsBgNH.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

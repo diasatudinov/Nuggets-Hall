@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "settingsIconNH.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
